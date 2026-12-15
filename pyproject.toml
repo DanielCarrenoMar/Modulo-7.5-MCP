@@ -1,0 +1,9 @@
+[project]
+name = "modulo7-mcp-poc"
+version = "0.1.0"
+description = "PoC de servidor MCP + MarkItDown con bridge HTTP local para Modulo 7.5"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=1.0.0",
+    "markitdown[pdf,docx,pptx,xlsx]>=0.1.0",
+]
