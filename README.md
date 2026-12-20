@@ -9,9 +9,9 @@
 ![MarkItDown](https://img.shields.io/badge/MarkItDown-PDF%20%7C%20DOCX%20%7C%20PPTX%20%7C%20XLSX-0F766E?style=flat)
 ![Local-First](https://img.shields.io/badge/Bridge-127.0.0.1%3A8765-20232a?style=flat)
 
-Servidor **MCP (`stdio`)** local con [MarkItDown](https://github.com/microsoft/markitdown) que conecta tus cursos, calendario y documentos de [Módulo 7](https://github.com/DanielCarrenoMar/Modulo-7.5) directamente con tu asistente o agente de código favorito. Todo se procesa en tu computadora mediante un bridge HTTP local, sin subir tus archivos a servidores externos.
+Servidor MCP local con [MarkItDown](https://github.com/microsoft/markitdown) que conecta tus cursos, calendario y documentos de [Módulo 7.5](https://github.com/DanielCarrenoMar/Modulo-7.5) directamente con tu asistente o agente de código favorito. Todo se procesa en tu computadora mediante un bridge HTTP local, sin subir tus archivos a servidores externos.
 
-> Requiere la PWA [Módulo 7](https://modulo-7-5-web.danielcm.workers.dev/) abierta en tu navegador para sincronizar tu biblioteca y el documento activo.
+> Requiere la PWA [Módulo 7.5](https://modulo-7-5-web.danielcm.workers.dev/) abierta en tu navegador para sincronizar tu biblioteca y el documento activo.
 
 ## Características ⭐
 
